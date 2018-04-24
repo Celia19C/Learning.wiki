@@ -7,7 +7,7 @@ Tenemos esta función con dos parámetros que nos devuelve otra función con un 
 
 ![](https://github.com/Celia19C/Learning/blob/master/wiki-img/ejer2a.png)
 
-Ya tenemos los parámetros definidos. Ahora los sustituimos al invocarla e invocamos a la función interna también (se puede hacer dentro de la primera función, al final; o fuera, después de invocar la función compose)
+Ya tenemos los parámetros definidos. Ahora los sustituimos al invocarla e invocamos a la función interna también (se puede hacer dentro de la primera función, al final; o fuera, después de invocar la función compose). Teniendo en cuenta que las funciones se resuelven de dentro para fuera, el resultado total sería 8.
 
 ![](https://github.com/Celia19C/Learning/blob/master/wiki-img/ejer2bee.png)
 
@@ -15,7 +15,9 @@ Ya tenemos los parámetros definidos. Ahora los sustituimos al invocarla e invoc
 
 ![](https://github.com/Celia19C/Learning/blob/master/wiki-img/ejer1.png)
 
-En esta función cuando damos el valor 5 al parámetro nos devuelve false porque cada vez que nos metemos en la función de nuevo, hasta llegar a 0 === 0, tenemos la exclamación delante, por lo tanto, es lo contrario (si es true, lo contrario es false y viceversa). Entonces cada vez que nos vamos metiendo en la función porque el valor sigue sin ser idéntico a 0, se van _acumulando_ las exclamaciones. De esta forma, se llega a que cuando n vale 5 nos devuelve false.
+Esto es lo que se llama una **función recursiva**, una función que se llama a si misma.
+
+Cuando damos el valor 5 al parámetro nos devuelve false porque cada vez que nos metemos en la función de nuevo, hasta llegar a 0 === 0, tenemos la exclamación delante, por lo tanto, es lo contrario (si es true, lo contrario es false y viceversa). Entonces cada vez que nos vamos metiendo en la función porque el valor sigue sin ser idéntico a 0, se van _acumulando_ las exclamaciones. De esta forma, se llega a que cuando n vale 5 nos devuelve false.
 Y, de igual manera cuando n vale 2 las exclamaciones acumuladas acaban por devolver un true. 
 
 Por lo tanto, vemos cómo con los número impares devuelve false y con los pares true. 
