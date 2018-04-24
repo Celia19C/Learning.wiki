@@ -3,7 +3,7 @@
 
 **Función pura**: Toda la información que necesita está dentro de su scope, ya sea como variable definida ahí o como argumento.
 
-**Clousure**: Es una función que utiliza información que no está en su scope, es decir, contiene variables libres. La información que necesita está fuera de la función.
+**Closure**: Es una función que utiliza información que no está en su scope, es decir, contiene variables libres. La información que necesita está fuera de la función.
 
 ![](https://github.com/Celia19C/Learning/blob/master/Captura%20de%20pantalla%20de%202018-04-24%2014-19-36.png)
 
